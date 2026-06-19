@@ -54,7 +54,7 @@ botoes.forEach(botao => {
 function verificarSenha() {
     const senha = document.getElementById("senha").value;
 
-    if (senha === "florescer") {
+    if (senha === "mj") {
 
         // esconde login
         document.getElementById("tela-login").style.display = "none";
