@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Florescer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<div id="tela-login" style="
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.95);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    color: white;
+    text-align: center;
+">
+    <h1>Florescer</h1>
+
+    <p>Esse espaço é só seu.</p>
+    <p>Digite a chave para entrar.</p>
+
+    <input type="password" id="senha" placeholder="Senha" style="padding:10px;">
+
+    <button onclick="verificarSenha()" style="margin-top:10px; padding:10px 20px;">
+        Entrar
+    </button>
+
+    <p id="erro" style="color:red;"></p>
+</div>
+
+<!-- INTRO -->
+<section id="intro" class="cap cap-intro hidden">
+    <div class="container">
+
+        <h1>Florescer</h1>
+
+        <p>Nem toda história começa com um encontro.</p>
+        <p>Algumas histórias começam com um coração cansado.</p>
+
+        <button class="btn-continuar">Continuar</button>
+
+    </div>
+</section>
+
+<!-- SILÊNCIO -->
+<section id="silencio" class="cap cap-silencio hidden">
+    <div class="container">
+
+        <p>Por muito tempo eu me acostumei com o silêncio.</p>
+        <p>Não porque gostasse dele.</p>
+        <p>Mas porque parecia mais seguro.</p>
+        <p>Para mim e para os outros.</p>
+        <p>Era mais fácil não criar expectativas.</p>
+        <p>Mais fácil viver apenas o momento.</p>
+        <p>Mais fácil não sentir.</p>
+
+        <button class="btn-continuar">Continuar</button>
+
+    </div>
+</section>
+
+<!-- DESPERTAR -->
+<section id="despertar" class="cap cap-despertar hidden">
+    <div class="container">
+
+        <p>
+            Então, sem perceber, algo começou a mudar.
+            Tudo começou de forma simples.
+            O perfil dela apareceu no meu Instagram e, depois de muito tempo sem conversar, voltamos a nos falar.
+        </p>
+
+        <p>
+            No começo era apenas uma conversa para colocar a vida em dia.
+            Falei sobre o fim do meu relacionamento, sobre as dúvidas que carregava e sobre tudo o que ainda estava tentando entender.
+            Ela ouviu. Ouviu de verdade. Sem julgamentos, sem pressa para responder, apenas presente.
+        </p>
+
+        <p>
+            Os dias passaram e as conversas começaram a fazer parte da minha rotina.
+            Foi nessa época que começamos a fazer devocionais juntos.
+            Meu objetivo inicial era outro.
+            Eu queria me aproximar de Deus novamente e acreditava que talvez isso pudesse me ajudar a reconstruir algo que havia perdido.
+        </p>
+
+        <p>
+            Mas a vida tinha planos diferentes.
+            Depois dos três primeiros dias ela não conseguiu mais continuar os devocionais comigo, e eu também parei.
+            Ainda assim, algo já havia sido despertado.
+        </p>
+
+        <p>
+            Sem perceber, comecei a sorrir para a tela do celular.
+            Comecei a sentir aquele frio na barriga sempre que uma notificação aparecia.
+            Comecei a esperar pelas nossas conversas e a perceber o quanto elas faziam falta quando não aconteciam.
+        </p>
+
+        <p>
+            E, pouco a pouco, comecei a enxergá-la com outros olhos.
+            Não apenas pelo sorriso ou pelos cabelos ruivos, mas pela forma como vivia, pela maneira como motivava as pessoas ao seu redor, pela fé que carregava e pelo companheirismo que demonstrava mesmo quando eu ainda falava sobre alguém que fazia parte do meu passado.
+        </p>
+
+        <p>
+            Foi então que percebi que o mais surpreendente não era o que eu sentia por ela.
+            Era perceber que, depois de tanto tempo, eu estava sentindo novamente.
+        </p>
+
+        <button class="btn-continuar">Continuar</button>
+
+    </div>
+</section>
+
+<!-- ELA -->
+<section id="ela" class="cap cap-ela hidden">
+    <div class="container">
+
+        <p>
+            Enquanto os dias passavam, comecei a perceber coisas nela que iam muito além da aparência.
+            Claro, era impossível não notar o sorriso que parecia iluminar qualquer conversa ou os cabelos ruivos que chamavam atenção sem que ela precisasse fazer esforço algum.
+        </p>
+
+        <p>
+            Mas o que realmente me fazia admirá-la estava além disso.
+            Estava na forma como tratava as pessoas, na maneira como sempre encontrava palavras para motivar quem estava ao seu redor e na leveza com que enfrentava os desafios da vida.
+        </p>
+
+        <p>
+            Havia também sua fé.
+            Ela não apenas falava sobre Deus, mas demonstrava aquilo em que acreditava através das próprias atitudes.
+        </p>
+
+        <p>
+            Em um mundo onde tantas pessoas tentam chamar atenção a qualquer custo, ela parecia encontrar valor em coisas completamente diferentes.
+        </p>
+
+        <p>
+            E quanto mais eu a conhecia, mais percebia que muitas das características que eu procurava em uma futura esposa já estavam ali.
+        </p>
+
+        <p>
+            Foi nesse momento que comecei a entender que ela havia se tornado muito mais do que apenas alguém com quem eu gostava de conversar.
+        </p>
+
+        <button class="btn-continuar">Continuar</button>
+
+    </div>
+</section>
+
+<!-- TRÊS DIAS -->
+<section id="tres-dias" class="cap cap-tres-dias hidden">
+    <div class="container">
+
+        <p>
+            Curiosamente, tudo começou com apenas três dias.
+            Três ligações. Três devocionais.
+        </p>
+
+        <p>
+            Na época, eu acreditava que estava fazendo aquilo por um motivo completamente diferente.
+            Meu desejo era me aproximar de Deus novamente.
+        </p>
+
+        <p>
+            Depois desses três dias, não conseguimos continuar.
+            A rotina mudou, os horários ficaram diferentes e os encontros simplesmente deixaram de acontecer.
+        </p>
+
+        <p>
+            Mas, olhando para trás, percebo que aqueles momentos tiveram um impacto muito maior do que eu imaginava.
+        </p>
+
+        <p>
+            Porque não foram os devocionais que mudaram alguma coisa.
+            Foram as conversas, a companhia e a forma como ela apareceu em um momento em que eu já não esperava sentir nada novo.
+        </p>
+
+        <p>
+            E, de alguma forma, três dias acabaram se tornando o começo de algo que eu jamais planejei.
+        </p>
+
+        <button class="btn-continuar">Continuar</button>
+
+    </div>
+</section>
+
+<!-- FLORESCER -->
+<section id="florescer" class="cap cap-final hidden">
+    <div class="container">
+
+        <p>
+            Talvez a parte mais bonita de toda essa história seja que ela nunca aconteceu da forma como eu teria imaginado.
+        </p>
+
+        <p>
+            Não houve grandes declarações. Não houve momentos perfeitos.
+        </p>
+
+        <p>
+            Houve apenas conversas, risadas e presença.
+        </p>
+
+        <p>
+            Depois de tanto tempo me protegendo dos sentimentos, eu havia me convencido de que não precisava mais deles.
+        </p>
+
+        <p>
+            Mas ela me fez perceber algo que eu havia esquecido.
+            Sentir não é uma fraqueza.
+        </p>
+
+        <p>
+            E mesmo sem perceber, ela despertou novamente aquele frio na barriga.
+        </p>
+
+        <p>
+            Talvez eu nunca saiba exatamente qual será o próximo capítulo dessa história.
+        </p>
+
+        <p>
+            Mas existe uma certeza que permanece.
+        </p>
+
+        <p>
+            Independentemente do futuro, ela foi a pessoa que me fez florescer novamente.
+        </p>
+
+        <button class="btn-continuar">Continuar</button>
+
+    </div>
+</section>
+
+<!-- ÁUDIO -->
+<audio id="bg-music" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>

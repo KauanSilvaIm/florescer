@@ -1,0 +1,159 @@
+body {
+    margin: 0;
+    color: #ffffff;
+    font-family: 'Rajdhani', sans-serif;
+
+    background-image: url("img/Mj.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* FUNDO COM BLUR */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+
+    background-image: url("img/Mj.jpg");
+    background-size: cover;
+    background-position: center;
+
+    filter: blur(12px);
+    opacity: 0.4;
+
+    transition: filter 1.5s ease, opacity 1.5s ease;
+
+    z-index: -1;
+}
+
+/* SEÇÕES */
+section {
+    position: relative;
+    z-index: 1;
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 40px 20px;
+
+    opacity: 1;
+    transition: opacity 0.6s ease, transform 1.8s ease;
+    transform: scale(1);
+}
+
+/* CONTAINER */
+.container {
+    max-width: 700px;
+    width: 100%;
+    text-align: center;
+}
+
+/* TEXTO */
+h1 {
+    font-size: 3rem;
+}
+
+p {
+    opacity: 0;
+    transform: translateY(10px);
+}
+
+/* animação texto */
+.p-anim {
+    animation: aparecer 1.4s ease forwards;
+}
+
+@keyframes aparecer {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* esconder seções */
+.hidden {
+    opacity: 0;
+    pointer-events: none;
+    transform: scale(1.02);
+    position: absolute;
+    width: 100%;
+    top: 0;
+    left: 0;
+}
+
+/* BLUR POR CAPÍTULO (CORRETO) */
+body.cap-intro::before {
+    filter: blur(10px);
+    opacity: 0.25;
+}
+
+body.cap-silencio::before {
+    filter: blur(9px);
+    opacity: 0.35;
+}
+
+body.cap-despertar::before {
+    filter: blur(7px);
+    opacity: 0.65;
+}
+
+body.cap-ela::before {
+    filter: blur(4px);
+    opacity: 0.8;
+}
+
+body.cap-tres-dias::before {
+    filter: blur(2px);
+    opacity: 0.9;
+}
+
+body.cap-florescer::before {
+    filter: blur(0px);
+    opacity: 1;
+}
+
+h1, p {
+    text-shadow:
+        0 1px 2px rgba(0,0,0,1),
+        0 2px 6px rgba(0,0,0,0.95),
+        0 0 10px rgba(0,0,0,0.9),
+        0 0 18px rgba(0,0,0,0.85);
+}
+
+/* coração escondido inicialmente */
+.hidden-heart {
+    opacity: 0;
+    transform: scale(0.6);
+    transition: opacity 1s ease, transform 1s ease;
+
+    font-size: 6rem;
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* quando aparece */
+.show-heart {
+    opacity: 1;
+    transform: scale(1.2);
+    animation: pulse 1.5s infinite ease-in-out;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1.2); }
+    50% { transform: scale(1.4); }
+}
+
+/* sumir texto */
+.fade-out {
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+
+#tela-login p {
+    opacity: 1 !important;
+    transform: none !important;
+}
